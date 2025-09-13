@@ -1,0 +1,26 @@
+/* Solarized Light Theme - Based on Ethan Schoonover's Solarized color scheme */
+:root {
+  --bg-primary: #fdf6e3;
+  --bg-secondary: #eee8d5;
+  --bg-tertiary: #eee8d5;
+  --text-primary: #657b83;
+  --text-secondary: #839496;
+  --text-muted: #93a1a1;
+  --border-primary: #d0c9b0;
+  --border-secondary: #d0c9b0;
+  --accent-primary: #268bd2;
+  --accent-hover: #2176bd;
+  --success: #859900;
+  --success-hover: #719e07;
+  --shadow: rgba(101,123,131,0.1);
+  --code-bg: #eee8d5;
+  --blockquote-border: #d33682;
+  --table-stripe: #eee8d5;
+  --table-header-bg: #d0c9b0;
+  --scrollbar-track: #eee8d5;
+  --scrollbar-thumb: #d0c9b0;
+  --scrollbar-thumb-hover: #c5be9d;
+  --drop-zone-border: #d0c9b0;
+  --drop-zone-hover-bg: #f5f0e7;
+  --drop-zone-hover-border: #268bd2;
+}

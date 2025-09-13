@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+; Remove Markdown Viewer file associations
+[-HKEY_CLASSES_ROOT\.md]
+[-HKEY_CLASSES_ROOT\.markdown]
+[-HKEY_CLASSES_ROOT\MarkdownFile]
+[-HKEY_CLASSES_ROOT\*\shell\MarkdownViewer]

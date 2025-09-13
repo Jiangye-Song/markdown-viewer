@@ -1,0 +1,152 @@
+/* Light Theme - Default GitHub-like styling */
+:root {
+  --bg-primary: #ffffff;
+  --bg-secondary: #f6f8fa;
+  --bg-tertiary: #f1f1f1;
+  --text-primary: #24292e;
+  --text-secondary: #586069;
+  --text-muted: #6a737d;
+  --border-primary: #e1e4e8;
+  --border-secondary: #dfe2e5;
+  --accent-primary: #0366d6;
+  --accent-hover: #0256cc;
+  --success: #28a745;
+  --success-hover: #218838;
+  --shadow: rgba(0,0,0,0.1);
+  --code-bg: #f6f8fa;
+  --blockquote-border: #dfe2e5;
+  --table-stripe: #f6f8fa;
+  --table-header-bg: #f6f8fa;
+  --scrollbar-track: #f1f1f1;
+  --scrollbar-thumb: #c1c1c1;
+  --scrollbar-thumb-hover: #a8a8a8;
+  --drop-zone-border: #d1d5da;
+  --drop-zone-hover-bg: #f1f8ff;
+  --drop-zone-hover-border: #0366d6;
+}
+
+/* Apply theme variables to existing styles */
+body {
+  background-color: var(--bg-tertiary);
+  color: var(--text-primary);
+}
+
+.content {
+  background: var(--bg-primary);
+}
+
+.markdown-content {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  box-shadow: 0 1px 3px var(--shadow);
+}
+
+.drop-zone {
+  background: var(--bg-primary);
+  border-color: var(--drop-zone-border);
+  color: var(--text-secondary);
+}
+
+.drop-zone.drag-over {
+  border-color: var(--drop-zone-hover-border);
+  background: var(--drop-zone-hover-bg);
+}
+
+.drop-message h2 {
+  color: var(--text-primary);
+}
+
+.btn {
+  background: var(--accent-primary);
+  color: white;
+}
+
+.btn:hover {
+  background: var(--accent-hover);
+}
+
+.btn-primary {
+  background: var(--success);
+}
+
+.btn-primary:hover {
+  background: var(--success-hover);
+}
+
+.footer {
+  background: var(--bg-primary);
+  border-top: 1px solid var(--border-primary);
+}
+
+.status {
+  color: var(--text-secondary);
+}
+
+/* Markdown content theming */
+.markdown-content h1,
+.markdown-content h2,
+.markdown-content h3,
+.markdown-content h4,
+.markdown-content h5,
+.markdown-content h6 {
+  color: var(--text-primary);
+}
+
+.markdown-content h1 {
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.markdown-content h2 {
+  border-bottom: 1px solid var(--border-secondary);
+}
+
+.markdown-content p {
+  color: var(--text-primary);
+}
+
+.markdown-content blockquote {
+  color: var(--text-muted);
+  border-left: 4px solid var(--blockquote-border);
+}
+
+.markdown-content code {
+  background: var(--code-bg);
+}
+
+.markdown-content pre {
+  background: var(--code-bg);
+}
+
+.markdown-content table th,
+.markdown-content table td {
+  border: 1px solid var(--border-secondary);
+}
+
+.markdown-content table th {
+  background: var(--table-header-bg);
+}
+
+.markdown-content table tr:nth-child(2n) {
+  background: var(--table-stripe);
+}
+
+.markdown-content a {
+  color: var(--accent-primary);
+}
+
+.markdown-content hr {
+  background: var(--border-primary);
+}
+
+/* Scrollbar theming */
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--scrollbar-thumb);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}

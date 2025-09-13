@@ -1,0 +1,54 @@
+/* Custom Theme Template - Copy and modify this file */
+:root {
+  /* Background Colors */
+  --bg-primary: #ffffff;        /* Main content background */
+  --bg-secondary: #f6f8fa;      /* Code blocks, tables */
+  --bg-tertiary: #f1f1f1;       /* App background */
+  
+  /* Text Colors */
+  --text-primary: #24292e;      /* Main text color */
+  --text-secondary: #586069;    /* Secondary text, status */
+  --text-muted: #6a737d;        /* Muted text, quotes */
+  
+  /* Border Colors */
+  --border-primary: #e1e4e8;    /* Main borders */
+  --border-secondary: #dfe2e5;  /* Table borders, HR */
+  
+  /* Accent Colors */
+  --accent-primary: #0366d6;    /* Links, buttons */
+  --accent-hover: #0256cc;      /* Button hover */
+  --success: #28a745;           /* Success buttons */
+  --success-hover: #218838;     /* Success button hover */
+  
+  /* Component Colors */
+  --shadow: rgba(0,0,0,0.1);
+  --code-bg: #f6f8fa;
+  --blockquote-border: #dfe2e5;
+  --table-stripe: #f6f8fa;
+  --table-header-bg: #f6f8fa;
+  --scrollbar-track: #f1f1f1;
+  --scrollbar-thumb: #c1c1c1;
+  --scrollbar-thumb-hover: #a8a8a8;
+  --drop-zone-border: #d1d5da;
+  --drop-zone-hover-bg: #f1f8ff;
+  --drop-zone-hover-border: #0366d6;
+}
+
+/* 
+ * CUSTOMIZATION GUIDE:
+ * 
+ * 1. Copy this file to create your own theme
+ * 2. Modify the CSS custom properties (--variables) above
+ * 3. Save the file in the themes folder
+ * 4. Select your theme from View > Themes menu
+ * 
+ * Color Suggestions:
+ * - Use web-safe hex colors (#000000 format)
+ * - Ensure good contrast ratios for readability
+ * - Test with both light and dark syntax highlighting
+ * 
+ * Examples:
+ * - Solarized: #fdf6e3 (bg), #657b83 (text), #268bd2 (accent)
+ * - Material: #fafafa (bg), #212121 (text), #2196f3 (accent)
+ * - Monokai: #272822 (bg), #f8f8f2 (text), #a6e22e (accent)
+ */

@@ -1,0 +1,97 @@
+{
+  "name": "markdown-viewer",
+  "version": "1.1.0",
+  "description": "A simple Electron-based markdown viewer with Windows integration",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "build-win": "electron-builder --win",
+    "build-msi": "electron-builder --win msi",
+    "build-nsis": "electron-builder --win nsis",
+    "dist": "electron-builder --publish=never"
+  },
+  "keywords": [
+    "markdown",
+    "viewer",
+    "electron",
+    "windows"
+  ],
+  "author": "Jiangye Song",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^27.0.0",
+    "electron-builder": "^24.6.4"
+  },
+  "dependencies": {
+    "markdown-it": "^13.0.2",
+    "highlight.js": "^11.8.0"
+  },
+  "build": {
+    "appId": "com.yourname.markdown-viewer",
+    "productName": "Markdown Viewer",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "**/*",
+      "!**/node_modules/*/{CHANGELOG.md,README.md,README,readme.md,readme}",
+      "!**/node_modules/*/{test,__tests__,tests,powered-test,example,examples}",
+      "!**/node_modules/*.d.ts",
+      "!**/node_modules/.bin",
+      "!**/*.{iml,o,hprof,orig,pyc,pyo,rbc,swp,csproj,sln,xproj}",
+      "!.editorconfig",
+      "!**/._*",
+      "!**/{.DS_Store,.git,.hg,.svn,CVS,RCS,SCCS,.gitignore,.gitattributes}",
+      "!**/{__pycache__,thumbs.db,.flowconfig,.idea,.vs,.nyc_output}",
+      "!**/{appveyor.yml,.travis.yml,circle.yml}",
+      "!**/{npm-debug.log,yarn.lock,.yarn-integrity,.yarn-metadata.json}"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "msi",
+          "arch": ["x64"]
+        },
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/icon.ico",
+      "fileAssociations": [
+        {
+          "ext": "md",
+          "name": "Markdown File",
+          "description": "Markdown Document",
+          "role": "Editor",
+          "icon": "assets/markdown-doc.ico"
+        },
+        {
+          "ext": "markdown",
+          "name": "Markdown File", 
+          "description": "Markdown Document",
+          "role": "Editor",
+          "icon": "assets/markdown-doc.ico"
+        }
+      ]
+    },
+    "msi": {
+      "oneClick": false,
+      "createDesktopShortcut": "always",
+      "createStartMenuShortcut": true,
+      "menuCategory": "Productivity",
+      "shortcutName": "Markdown Viewer",
+      "runAfterFinish": false,
+      "artifactName": "${productName}-${version}-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Markdown Viewer"
+    }
+  }
+}

@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Markdown Viewer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="node_modules/highlight.js/styles/github.css">
+</head>
+<body>
+    <div class="container">        
+        <div class="content">
+            <div class="drop-zone" id="drop-zone">
+                <div class="drop-message">
+                    <h2>📄 Markdown Viewer</h2>
+                    <p>Drag and drop a markdown file here</p>
+                    <p>or</p>
+                    <button id="select-file-btn" class="btn btn-primary">Select File</button>
+                    <div class="supported-formats">
+                        <small>Supported formats: .md, .markdown, .mdown, .mkd, .mkdn</small>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="markdown-content" id="markdown-content" style="display: none;">
+                <!-- Rendered markdown will appear here -->
+            </div>
+        </div>
+        
+        <div class="footer">
+            <div class="status-left">
+                <span id="status">Ready</span>
+            </div>
+            <div class="status-right">
+                <span id="theme-indicator">Theme: Light</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="renderer.js"></script>
+</body>
+</html>
